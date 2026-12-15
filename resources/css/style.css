@@ -1,0 +1,257 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: "Lato", "Arial", sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    color: #1c1c1c;
+    text-rendering: optimizeLegibility;
+    background-color: #fff;
+}
+
+.row {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.719), rgba(0, 0, 0, 0.719)), url(img/hero.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+h1,h2,h3 {
+    text-transform: uppercase;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+
+h1 {
+    margin-top: 0;
+    color: #fff;
+    font-weight: 300;
+    word-spacing: 3px;
+}
+
+
+h2 {
+    font-size: 180%;
+    text-align: center;
+    margin-bottom: 30px;
+
+}
+h2::after{
+    display: block;
+    height: 2px;
+    width: 100px;
+    background-color: #7a797993;
+    content: " ";
+    margin: 0 auto;
+    margin-top: 30px;
+}
+h3{
+    font-size: 110%;
+    margin-bottom: 15px;
+}
+
+.header-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 1140px;
+    transform: translate(-50%, -50%);
+}
+
+.btn:link,
+.btn:visited {
+    display: inline-block;
+    padding: 10px 30px;
+    border-radius: 100px;
+    text-decoration: none;
+    transition: background-color 0.2s, border 0.2s, color0.2s;
+}
+
+.btn-full:link,
+.btn-full:visited {
+    background-color: #ffffff93;
+    margin-right: 10px;
+    color: #fff;
+    border: 1px solid #ffffff93;
+}
+
+.btn-border:link,
+.btn-border:visited {
+    border: 1px solid #ffffff93;
+    color: #ffffff93;
+}
+
+.btn:hover,
+.btn:active {
+    background-color: #7a797993;
+}
+
+.btn-full:hover,
+.btn-full:active {
+    border: 1px solid #7a797993;
+}
+
+.btn-border:hover,
+.btn-border:active {
+    border: 1px solid #7a797993;
+    color: #fff;
+
+}
+
+.logo-white {
+    height: 100px;
+    width: auto;
+    float: left;
+    margin-top: 20px;
+}
+
+.main-nav {
+    float: right;
+    list-style: none;
+    margin-top: 50px;
+}
+
+.main-nav li {
+    display: inline-block;
+    margin-left: 40px;
+
+
+}
+
+.main-nav li a:link,
+.main-nav li a:visited {
+    padding: 8px 0;
+    text-decoration: none;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 90%;
+    border-bottom: 2px solid transparent;
+    transition: border-bottom 0.2s;
+}
+
+.main-nav li a:hover,
+.main-nav li a:active {
+    border-bottom: 2px solid #7a797993;
+}
+
+section {
+    padding: 80px 0;
+}
+.feature-text{
+    width: 70%;
+    margin-left: 15%;
+    margin-bottom: 20px;
+    line-height: 145%;
+}
+box{
+    padding: 1%;
+}
+.box p{
+    font-size: 90%;
+    text-align: justify;
+    line-height: 145%;
+}
+.icon-big{
+    display: block;
+    color: #1c1c1c;
+    font-size: 300%;
+    margin-bottom: 10px;
+}
+.section-meals{
+    padding: 0;
+}
+.meal-showcase{
+    list-style: none;
+    width: 100%;
+
+}
+.meal-showcase li{
+    width: 25%;
+    float: left;
+    display: block;
+}
+.meal-photo{
+    width: 100%;
+    margin: 0%;
+    overflow: hidden;
+    background-color: #000;
+}
+.meal-photo img{
+    opacity: 0.7;
+    width: 100%;
+    height: auto;
+    transform: scale(1.15);
+    transition: transform 0.5s, opacity 0.5s;
+}
+.meal-photo img:hover{
+    transform: scale(1.04);
+    opacity: 1;
+}
+footer{
+    background-color: #0f0f0f;
+    padding: 60px;
+}
+.footer-navs{
+    list-style: none;
+    float: left;
+}
+.social-navs{
+    list-style: none;
+    float: right;
+}
+.footer-navs li a:link,
+.footer-navs li a:visited,
+.social-navs li a:link,
+.social-navs li a:visited{
+    color: #585555;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.footer-navs li,
+.social-navs li{
+    display: inline-block;
+    margin-left: 20px;
+}
+.footer-navs li a:hover,
+.footer-navs li a:active{
+    color: #f5f5f5;
+
+}
+.ion-social-facebook,
+.ion-social-twitter,
+.ion-social-googleplus,
+.ion-social-instagram{
+    font-size: 180%;
+
+}
+.ion-social-facebook:hover,
+.ion-social-facebook:active{
+    color: #0866ff;
+}
+.ion-social-twitter:hover,
+.ion-social-facebook:active{
+    color: #1da1f2;
+}
+.ion-social-googleplus:hover,
+.ion-social-googleplus:active{
+    color: #DD4B39;
+}
+.ion-social-instagram:hover,
+.ion-social-instagram-active{
+    color: #d6249f;
+}
+footer p{
+    color: #808080;
+    text-align: center;
+    margin-top: 15px;
+}
+
